@@ -2,8 +2,6 @@
 
 Site responsivo desenvolvido como projeto final do Módulo 2 de **HTML5 e CSS3** do [Curso em Vídeo](https://cursoemvideo.com). A página conta a história da criação do mascote do Android.
 
-🔗 **[Acesse o projeto online](#)** *(coloque o link do seu GitHub Pages aqui)*
-
 ## 🛠️ Tecnologias
 * HTML5
 * CSS3
